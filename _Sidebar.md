@@ -11,7 +11,7 @@
 - 
 
 AWS S3를 이용한 이미지 업로드 기능 구현
-[Spring Security]
+[[Spring Security]]
 Travis Ci & CD
 팀 규칙
 팀 문화
