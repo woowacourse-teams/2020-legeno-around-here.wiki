@@ -12,4 +12,4 @@
 ---
 - [[AWS S3를 이용한 이미지 업로드 기능 구현]]
 - [[Spring Security]]
-- [[Travis Ci & CD]]
+- [[Travis Ci / CD]]
