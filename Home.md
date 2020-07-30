@@ -1,1 +1,3 @@
-Welcome to the 2020-legeno-around-here wiki!
+안녕하세요!!
+
+이따비 팀의 Wiki입니다 :)
